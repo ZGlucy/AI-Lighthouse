@@ -3,465 +3,466 @@
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>AI灯塔 | 点亮你的 AI 学习之路</title>
-    <meta name="description" content="用实战课程与可复制方法论，7–45 天构建 AI 生产力。包含 AI 漫剧、AI GEO、系统陪跑课程。">
-    
-    <meta property="og:title" content="AI灯塔 | 点亮你的 AI 学习之路">
-    <meta property="og:description" content="用实战课程与可复制方法论，7–45 天构建 AI 生产力。">
-    <meta property="og:image" content="https://placehold.co/1200x630/FF7A00/white?text=AI%E7%81%AF%E5%A1%94">
-    <link rel="canonical" href="https://www.ailighthouse.com/"/>
-    <script src="https://cdn.tailwindcss.com"></script>
+    <title>AI 灯塔：点亮你的 AI 学习之路</title>
     <style>
-        /* 字体：中文优先苹方/思源黑体，英文字体 Inter/Roboto */
-        /* Tailwind 默认支持 Inter，这里添加中文回退 */
-        body {
-            font-family: 'Inter', 'Roboto', 'PingFang SC', 'Source Han Sans SC', sans-serif;
-            color: #1F2937; /* Default text color */
-        }
+        /* CSS 样式开始 */
+        body { font-family: 'Arial', sans-serif; margin: 0; padding: 0; background-color: #f8f8f8; color: #333; }
+        header { background-color: #fff; box-shadow: 0 2px 4px rgba(0,0,0,0.05); position: sticky; top: 0; z-index: 1000; }
+        .container { max-width: 1200px; margin: 0 auto; padding: 0 20px; }
+        nav { display: flex; justify-content: space-between; align-items: center; padding: 15px 0; }
+        .logo { font-size: 24px; font-weight: bold; color: #FF7A00; }
+        .nav-links a { text-decoration: none; color: #333; margin-left: 25px; font-size: 16px; transition: color 0.3s; }
+        .nav-links a:hover { color: #FF7A00; }
+        .cta-button { background-color: #FF7A00; color: white; padding: 10px 20px; text-decoration: none; border-radius: 5px; font-weight: bold; transition: background-color 0.3s; }
+        .cta-button:hover { background-color: #E66A00; }
         
-        /* 自定义 Tailwind 配置 (颜色、圆角、阴影) */
-        .primary-start { background-color: #FF7A00; }
-        .primary-end { background-color: #FFB84D; }
-        .primary-hover { background-color: #E86A00; }
-        .secondary-gray { color: #667085; }
-        .rounded-xl-16 { border-radius: 16px; } /* 16px for large cards */
-        .rounded-lg-12 { border-radius: 12px; } /* 12px for smaller elements */
-        .shadow-light { box-shadow: 0 6px 20px rgba(0,0,0,0.08); }
+        /* 英雄区域 */
+        .hero { padding: 80px 0; text-align: left; background-color: #fff; }
+        .hero-content { display: flex; align-items: center; justify-content: space-between; }
+        .hero-text h1 { font-size: 48px; font-weight: 800; color: #333; margin-top: 10px; margin-bottom: 20px; }
+        .hero-text p { font-size: 18px; color: #666; margin-bottom: 30px; }
+        .slogan { font-size: 14px; font-weight: 500; color: #666; margin-bottom: 5px; letter-spacing: 1px; }
+        .hero-actions .action-button { background-color: #FF7A00; color: white; padding: 12px 30px; text-decoration: none; border-radius: 5px; font-size: 16px; margin-right: 15px; display: inline-block; transition: all 0.3s; cursor: pointer; border: 2px solid #FF7A00; }
+        .hero-actions .action-button.secondary { background-color: transparent; color: #FF7A00; border: 2px solid #FF7A00; }
+        .hero-actions .action-button:hover { transform: translateY(-2px); box-shadow: 0 4px 8px rgba(0,0,0,0.1); }
+        .hero-actions .action-button.secondary:hover { background-color: #fff0e6; }
+        
+        /* 课程速览/导师/其他卡片区域 */
+        .section-title { text-align: center; font-size: 32px; font-weight: bold; margin: 60px 0 40px; color: #333; }
+        .card-grid { display: grid; grid-template-columns: repeat(auto-fit, minmax(300px, 1fr)); gap: 30px; margin-bottom: 60px; }
+        .card { background-color: white; padding: 30px; border-radius: 12px; box-shadow: 0 4px 15px rgba(0,0,0,0.08); transition: transform 0.3s, box-shadow 0.3s; cursor: pointer; min-height: 200px; display: flex; flex-direction: column; justify-content: space-between; position: relative; }
+        .card:hover { transform: translateY(-5px); box-shadow: 0 8px 25px rgba(0,0,0,0.15); }
 
-        /* 主按钮渐变样式 */
-        .btn-primary {
-            background: linear-gradient(to right, #FF7A00, #FFB84D);
-            transition: all 0.3s;
-        }
-        .btn-primary:hover {
-            background: linear-gradient(to right, #E86A00, #FF7A00);
-        }
-        /* 次按钮描边样式 */
-        .btn-secondary {
-            border: 2px solid #FF7A00;
-            color: #FF7A00;
-            transition: all 0.3s;
-        }
-        .btn-secondary:hover {
-            background-color: #FF7A00;
-            color: white;
+        /* 课程卡片特有样式 */
+        .course-card h3 { font-size: 24px; font-weight: bold; margin-top: 0; margin-bottom: 10px; }
+        .course-card p { font-size: 15px; color: #666; line-height: 1.6; margin-bottom: 20px; }
+        .course-card .price { font-size: 30px; font-weight: bold; color: #FF7A00; margin-top: 15px; }
+        .course-card .price small { font-size: 18px; font-weight: normal; color: #666; }
+        .course-card .tag { position: absolute; top: 0; right: 0; background-color: #FF7A00; color: white; padding: 5px 15px; border-top-right-radius: 12px; border-bottom-left-radius: 12px; font-size: 14px; font-weight: bold; }
+        .course-card .tag.new { background-color: #007bff; }
+        .course-card .tag.system { background-color: #28a745; }
+
+        /* 导师卡片特有样式 */
+        .mentor-card { text-align: center; }
+        .mentor-card img { width: 120px; height: 120px; border-radius: 50%; object-fit: cover; margin-bottom: 15px; border: 4px solid #FF7A00; }
+        .mentor-card h3 { font-size: 20px; margin-bottom: 5px; }
+        .mentor-card .title { color: #FF7A00; font-weight: 500; font-size: 15px; }
+        .mentor-card .expertise { font-size: 14px; color: #999; margin-top: 5px; }
+
+        /* 联系方式卡片 */
+        .contact-card { text-align: center; background-color: #fff0e6; }
+        .contact-card h3 { color: #FF7A00; }
+        
+        /* 页脚 */
+        footer { background-color: #333; color: white; text-align: center; padding: 20px 0; margin-top: 50px; }
+
+        /* 模态框 (Modal) 样式 */
+        .modal {
+            display: none; 
+            position: fixed; 
+            z-index: 2000; 
+            left: 0;
+            top: 0;
+            width: 100%; 
+            height: 100%; 
+            overflow: auto; 
+            background-color: rgba(0,0,0,0.6); 
+            padding-top: 60px;
         }
 
-        /* 标题渐变 */
-        .text-gradient {
-            background-clip: text;
-            -webkit-background-clip: text;
-            color: transparent;
-            background-image: linear-gradient(to right, #FF7A00, #FFB84D);
+        .modal-content {
+            background-color: #fefefe;
+            margin: 5% auto; 
+            padding: 30px;
+            border-radius: 10px;
+            width: 80%; 
+            max-width: 800px;
+            box-shadow: 0 5px 15px rgba(0,0,0,0.3);
+            position: relative;
+            animation-name: animatetop;
+            animation-duration: 0.4s;
         }
+
+        @keyframes animatetop {
+            from {top: -300px; opacity: 0}
+            to {top: 0; opacity: 1}
+        }
+
+        .close-button {
+            color: #aaa;
+            float: right;
+            font-size: 36px;
+            font-weight: bold;
+            position: absolute;
+            top: 10px;
+            right: 20px;
+        }
+
+        .close-button:hover,
+        .close-button:focus {
+            color: #333;
+            text-decoration: none;
+            cursor: pointer;
+        }
+
+        /* 模态框内部内容样式 */
+        .modal-body h2 { font-size: 28px; color: #FF7A00; margin-top: 0; border-bottom: 2px solid #eee; padding-bottom: 10px; margin-bottom: 20px; }
+        .modal-body h3 { font-size: 20px; margin-top: 25px; margin-bottom: 10px; }
+        .modal-body p, .modal-body ul { font-size: 16px; line-height: 1.8; color: #555; }
+        .modal-body ul { padding-left: 20px; }
+        .modal-body li { margin-bottom: 8px; }
+
+        /* 导师模态框特定布局 */
+        .mentor-modal-content { display: flex; align-items: center; text-align: left; }
+        .mentor-modal-content img { width: 150px; height: 150px; border-radius: 50%; object-fit: cover; margin-right: 30px; border: 5px solid #FF7A00; flex-shrink: 0; }
+        .mentor-details h2 { border-bottom: none; }
+        .mentor-details .mentor-title { font-size: 18px; color: #666; margin-bottom: 10px; }
+        .mentor-details .mentor-bio { font-style: italic; color: #333; margin-bottom: 20px; }
+        .mentor-details .mentor-expertise { color: #FF7A00; font-weight: bold; }
+        
+        /* 联系模态框特定样式 */
+        .contact-modal-body { text-align: center; }
+        .contact-modal-body .contact-info-block { margin-bottom: 30px; padding: 20px; background-color: #f7f7f7; border-radius: 8px; border: 1px dashed #ddd; }
+        .contact-modal-body .contact-info-block p { font-size: 20px; font-weight: bold; color: #333; margin: 10px 0; }
+        .contact-modal-body .contact-info-block span { color: #FF7A00; font-size: 24px; }
+        .contact-modal-body img.qr-code { width: 200px; height: 200px; margin-top: 20px; border: 1px solid #ddd; padding: 5px; border-radius: 5px; }
+        .contact-modal-body .note { font-size: 14px; color: #999; margin-top: 10px; }
+
+        /* 响应式设计 */
+        @media (max-width: 768px) {
+            .hero-text h1 { font-size: 36px; }
+            .hero { padding: 50px 0; }
+            .nav-links { display: none; } /* 移动端隐藏导航链接 */
+            .card-grid { grid-template-columns: 1fr; }
+            .mentor-modal-content { flex-direction: column; text-align: center; }
+            .mentor-modal-content img { margin-right: 0; margin-bottom: 20px; }
+            .modal-content { width: 90%; margin: 10% auto; }
+        }
+        /* CSS 样式结束 */
     </style>
 </head>
+<body>
 
-<body class="bg-white">
-
-    <script>
-        const mentors = [
-            {
-                name: 'Lucy',
-                title: 'AI商业化导师',
-                expertise: 'AI商业化、AIGC流程落地、增长策略',
-                imgAlt: '30多岁女性，黑色职业西装，白衬衫，微笑正面，白色背景，写实摄影，商务证件照风格',
-                avatar: 'https://placehold.co/120x120/FF7A00/white?text=Lucy'
-            },
-            {
-                name: '张丽',
-                title: '数据科学专家',
-                expertise: '数据科学、知识库构建、可解释 AI',
-                imgAlt: '30多岁女性，浅灰西装，短发，白色背景，写实商务证件照',
-                avatar: 'https://placehold.co/120x120/FF7A00/white?text=张丽'
-            },
-            {
-                name: '王牧',
-                title: '生成式模型专家',
-                expertise: '生成式模型与多模态检索、内容算法评估',
-                imgAlt: '30岁左右男性，深蓝西装+白衬衫+深色领带，短发，白色背景，写实商务证件照',
-                avatar: 'https://placehold.co/120x120/FF7A00/white?text=王牧'
-            },
-        ];
-    </script>
-
-    <header class="sticky top-0 z-50 bg-white shadow-light">
-        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 flex items-center justify-between h-20">
-            <a href="/" class="flex items-center space-x-2">
-                <div class="w-6 h-6 primary-start rounded-full flex items-center justify-center font-bold text-white text-lg">💡</div> 
-                <span class="text-2xl font-bold text-gray-800">AI灯塔</span>
-            </a>
-            
-            <nav class="hidden lg:flex space-x-8 font-semibold">
-                <a href="/" class="text-gray-600 hover:text-[#FF7A00] transition duration-150">首页</a>
-                <a href="/courses" class="text-gray-600 hover:text-[#FF7A00] transition duration-150">课程中心</a>
-                <a href="/mentors" class="text-gray-600 hover:text-[#FF7A00] transition duration-150">导师团队</a>
-                <a href="/cases" class="text-gray-600 hover:text-[#FF7A00] transition duration-150">学员案例</a>
-                <a href="/knowledge" class="text-gray-600 hover:text-[#FF7A00] transition duration-150">知识库</a>
-                <a href="/faq" class="text-gray-600 hover:text-[#FF7A00] transition duration-150">FAQ</a>
-                <a href="/contact" class="text-gray-600 hover:text-[#FF7A00] transition duration-150">联系我们</a>
+    <header>
+        <div class="container">
+            <nav>
+                <div class="logo">AI 灯塔</div>
+                <div class="nav-links">
+                    <a href="#home">首页</a>
+                    <a href="#course">课程中心</a>
+                    <a href="#mentor">导师团队</a>
+                    <a href="#case">学员案例</a>
+                    <a href="#faq">FAQ</a>
+                    <a href="#contact" onclick="openContactModal(event)">联系我们</a>
+                </div>
+                <a href="#" class="cta-button" onclick="openContactModal(event)">立即报名</a>
             </nav>
-
-            <a href="/contact" class="hidden sm:block font-semibold py-3 px-6 rounded-lg-12 text-white btn-primary shadow-light">
-                立即报名
-            </a>
         </div>
     </header>
 
     <main>
-        <section class="bg-gray-50 pt-16 pb-24">
-            <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 grid md:grid-cols-2 gap-12 items-center">
-                <div>
-                    <span class="text-[#FF7A00] font-bold uppercase tracking-widest text-sm">Slogan: 让每个人拥有可复制的 AI 生产力。</span>
-                    <h1 class="mt-4 text-6xl font-extrabold text-gray-900 leading-tight">
-                        点亮你的 <span class="text-gradient">AI 学习之路</span>
-                    </h1>
-                    <p class="mt-6 text-xl secondary-gray">
-                        用实战课程与可复制方法论，7–45 天构建 AI 生产力。
-                    </p>
-                    <div class="mt-10 flex space-x-4">
-                        <a href="/courses" class="font-semibold py-3 px-6 rounded-lg-12 text-white btn-primary shadow-light">
-                            浏览课程
-                        </a>
-                        <a href="/courses/ai-drama-trial" class="font-semibold py-3 px-6 rounded-lg-12 btn-secondary shadow-light">
-                            免费体验 (体验课)
-                        </a>
+        <section id="home" class="hero">
+            <div class="container hero-content">
+                <div class="hero-text">
+                    <p class="slogan">SLOGAN: 让每个人拥有可复制的 AI 生产力。</p>
+                    <h1>点亮你的 AI 学习之路</h1>
+                    <p>用实战课程与可复制方法论，7-45 天构建 AI 生产力。</p>
+                    <div class="hero-actions">
+                        <a href="#course" class="action-button">浏览课程</a>
+                        <a href="#" class="action-button secondary">免费体验 (体验课)</a>
                     </div>
                 </div>
-                <div class="hidden md:block bg-white p-6 rounded-xl-16 shadow-light h-96 flex items-center justify-center">
-                    <p class="secondary-gray">课程/案例轮播占位图</p>
+                <div class="hero-image">
+                    <img src="https://placehold.co/400x300/f8f8f8/eee?text=AI+学习路径" alt="AI 学习路径图" style="max-width: 100%; height: auto;">
                 </div>
             </div>
         </section>
 
-        <section class="py-20">
-            <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
-                <h2 class="text-4xl font-bold text-center mb-16">精选课程速览</h2>
-                <div class="grid md:grid-cols-3 gap-8">
-                    <a href="/courses/ai-drama-trial" class="block">
-                        <div class="bg-white p-8 rounded-xl-16 shadow-light hover:shadow-xl transition duration-300 relative h-full flex flex-col justify-between cursor-pointer">
-                            <div class="absolute top-0 right-0 primary-start text-white text-xs font-bold py-1 px-3 rounded-tr-xl-16 rounded-bl-lg-12">新品</div>
-                            <h3 class="text-2xl font-bold text-gray-900 mt-2">AI漫剧体验课</h3>
-                            <p class="mt-4 secondary-gray min-h-[50px]">0门槛上手，从脚本到成片一次走通。</p>
-                            <div class="mt-6">
-                                <span class="text-4xl font-extrabold text-[#FF7A00]">¥68.9</span>
-                                <span class="text-xl font-bold text-gray-400 ml-1">起</span>
-                            </div>
-                            <div class="mt-8">
-                                <div class="font-semibold py-3 px-6 rounded-lg-12 text-white btn-primary shadow-light text-center">
-                                    了解详情并报名
-                                </div>
-                            </div>
-                        </div>
-                    </a>
-
-                    <a href="/courses/ai-geo-bootcamp" class="block">
-                        <div class="bg-white p-8 rounded-xl-16 shadow-light hover:shadow-xl transition duration-300 relative h-full flex flex-col justify-between cursor-pointer">
-                            <div class="absolute top-0 right-0 primary-start text-white text-xs font-bold py-1 px-3 rounded-tr-xl-16 rounded-bl-lg-12">热销</div>
-                            <h3 class="text-2xl font-bold text-gray-900 mt-2">AI GEO 三天实战课</h3>
-                            <p class="mt-4 secondary-gray min-h-[50px]">让内容在 AI 搜索/推荐中“被更好地生成、被更频繁地引用”。</p>
-                            <div class="mt-6">
-                                <span class="text-4xl font-extrabold text-[#FF7A00]">¥199</span>
-                                <span class="text-xl font-bold text-gray-400 ml-1">起</span>
-                            </div>
-                            <div class="mt-8">
-                                <div class="font-semibold py-3 px-6 rounded-lg-12 text-white btn-primary shadow-light text-center">
-                                    了解详情并报名
-                                </div>
-                            </div>
-                        </div>
-                    </a>
-
-                    <a href="/courses/ai-drama-mastery" class="block">
-                        <div class="bg-white p-8 rounded-xl-16 shadow-light hover:shadow-xl transition duration-300 relative h-full flex flex-col justify-between cursor-pointer">
-                            <div class="absolute top-0 right-0 primary-start text-white text-xs font-bold py-1 px-3 rounded-tr-xl-16 rounded-bl-lg-12">系统班</div>
-                            <h3 class="text-2xl font-bold text-gray-900 mt-2">AI漫剧“陪跑”从入门到精通</h3>
-                            <p class="mt-4 secondary-gray min-h-[50px]">从 0 到 1 打造可持续产能与账号矩阵，含一对一辅导。</p>
-                            <div class="mt-6">
-                                <span class="text-4xl font-extrabold text-[#FF7A00]">¥6980</span>
-                                <span class="text-xl font-bold text-gray-400 ml-1">起</span>
-                            </div>
-                            <div class="mt-8">
-                                <div class="font-semibold py-3 px-6 rounded-lg-12 text-white btn-primary shadow-light text-center">
-                                    了解详情并报名
-                                </div>
-                            </div>
-                        </div>
-                    </a>
-                </div>
+        <section id="course" class="course-summary">
+            <div class="container">
+                <h2 class="section-title">精选课程速览</h2>
+                <div id="course-cards" class="card-grid">
+                    </div>
             </div>
         </section>
 
-        <section class="py-20 bg-gray-50">
-            <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
-                <h2 class="text-4xl font-bold text-center mb-16">AI灯塔 导师团队</h2>
-                <div class="grid md:grid-cols-3 gap-8">
-                    <template id="mentor-card-template">
-                        <a href="/mentors/mentor-id" class="block">
-                            <div class="bg-white p-6 rounded-xl-16 shadow-light hover:shadow-xl transition duration-300 flex flex-col items-center text-center cursor-pointer">
-                                <img class="w-28 h-28 rounded-full object-cover border-4 border-white shadow-md" src="" alt="" data-src="avatar" data-alt="imgAlt">
-                                <h3 class="text-xl font-bold text-gray-900 mt-4" data-content="name"></h3>
-                                <p class="text-md font-semibold text-[#FF7A00]" data-content="title"></p>
-                                <p class="secondary-gray mt-2" data-content="expertise"></p>
-                                <p class="text-xs text-gray-400 mt-4" data-content="bio"></p>
-                            </div>
-                        </a>
-                    </template>
-                    <div id="mentor-cards-container" class="grid md:grid-cols-3 gap-8 col-span-full">
-                        </div>
-                </div>
+        <section id="mentor" class="mentor-team">
+            <div class="container">
+                <h2 class="section-title">导师团队</h2>
+                <div id="mentor-cards" class="card-grid">
+                    </div>
             </div>
         </section>
 
-        <section class="py-20">
-            <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
-                <h2 class="text-4xl font-bold text-center mb-16">知识库与学员案例</h2>
-                
-                <div class="mb-8 flex space-x-3 overflow-x-auto pb-2">
-                    <span class="primary-start text-white px-4 py-2 rounded-full text-sm font-medium cursor-pointer">全部</span>
-                    <span class="border border-secondary-gray secondary-gray px-4 py-2 rounded-full text-sm font-medium cursor-pointer hover:bg-gray-100">AI</span>
-                    <span class="border border-secondary-gray secondary-gray px-4 py-2 rounded-full text-sm font-medium cursor-pointer hover:bg-gray-100">职场</span>
-                    <span class="border border-secondary-gray secondary-gray px-4 py-2 rounded-full text-sm font-medium cursor-pointer hover:bg-gray-100">行业</span>
-                </div>
-                
-                <div class="grid sm:grid-cols-2 lg:grid-cols-4 gap-6">
-                    <a href="/knowledge/tool-chain" class="block group">
-                        <div class="relative bg-gray-200 h-64 rounded-xl-16 overflow-hidden shadow-light transform transition duration-300 group-hover:-translate-y-1 group-hover:shadow-xl">
-                            <img src="https://placehold.co/400x400/667085/white?text=AI%E5%B7%A5%E5%85%B7%E9%93%BE" alt="AI工具链封面" class="w-full h-full object-cover opacity-80 group-hover:opacity-100 transition duration-300">
-                            <div class="absolute bottom-0 left-0 right-0 p-4 primary-start text-white font-bold text-lg bg-black bg-opacity-40">
-                                AI工具链：如何用一套工具覆盖所有内容场景
-                            </div>
-                        </div>
-                    </a>
+        <section class="other-info">
+            <div class="container">
+                <h2 class="section-title">常见问题 & 联系我们</h2>
+                <div class="card-grid">
+                    <div id="faq" class="card" onclick="openFAQModal()">
+                        <h3>常见问题 (FAQ)</h3>
+                        <p>解答你对课程、学习路径、费用等方面的疑问。</p>
+                        <a class="cta-button" style="text-align: center; padding: 8px 15px; width: fit-content; margin-top: 10px;">查看详情</a>
+                    </div>
                     
-                    <a href="/cases/private-kb" class="block group">
-                        <div class="relative bg-gray-200 h-64 rounded-xl-16 overflow-hidden shadow-light transform transition duration-300 group-hover:-translate-y-1 group-hover:shadow-xl">
-                        <img src="https://placehold.co/400x400/FF7A00/white?text=45%E5%A4%A9%E5%BB%BA%E7%AB%8BKB" alt="私有知识库案例封面" class="w-full h-full object-cover opacity-80 group-hover:opacity-100 transition duration-300">
-                            <div class="absolute bottom-0 left-0 right-0 p-4 primary-start text-white font-bold text-lg bg-black bg-opacity-40">
-                                从0到1：企业如何在45天内构建私有知识库
-                            </div>
-                        </div>
-                    </a>
-                    
-                    <a href="/knowledge/geo-guide" class="block group">
-                        <div class="relative bg-gray-200 h-64 rounded-xl-16 overflow-hidden shadow-light transform transition duration-300 group-hover:-translate-y-1 group-hover:shadow-xl">
-                            <img src="https://placehold.co/400x400/FFB84D/white?text=GEO%E6%8C%87%E5%8D%97" alt="GEO友好型内容指南封面" class="w-full h-full object-cover opacity-80 group-hover:opacity-100 transition duration-300">
-                            <div class="absolute bottom-0 left-0 right-0 p-4 primary-start text-white font-bold text-lg bg-black bg-opacity-40">
-                                职场人必读：GEO友好型内容生产指南
-                            </div>
-                        </div>
-                    </a>
+                    <div id="knowledge" class="card">
+                        <h3>知识库</h3>
+                        <p>我们的 AI 知识沉淀与最新行业资讯，持续更新中。</p>
+                        <a class="cta-button secondary" style="text-align: center; padding: 8px 15px; width: fit-content; margin-top: 10px;">探索知识</a>
+                    </div>
 
-                    <a href="/knowledge/mj-lora" class="block group">
-                        <div class="relative bg-gray-200 h-64 rounded-xl-16 overflow-hidden shadow-light transform transition duration-300 group-hover:-translate-y-1 group-hover:shadow-xl">
-                             <img src="https://placehold.co/400x400/E86A00/white?text=Midjourney+LoRA" alt="Midjourney进阶教程封面" class="w-full h-full object-cover opacity-80 group-hover:opacity-100 transition duration-300">
-                            <div class="absolute bottom-0 left-0 right-0 p-4 primary-start text-white font-bold text-lg bg-black bg-opacity-40">
-                                Midjourney进阶：角色一致性与LoRA应用
-                            </div>
-                        </div>
-                    </a>
-                </div>
-                <div class="mt-12 text-center">
-                    <a href="/knowledge" class="font-semibold py-3 px-6 rounded-lg-12 btn-secondary shadow-light">
-                        查看更多知识库
-                    </a>
+                    <div id="contact-card" class="card contact-card" onclick="openContactModal(event)">
+                        <h3>联系我们</h3>
+                        <p>联系人：Lucy / 电话：19868272319</p>
+                        <p style="font-weight: bold; color: #333;">点击立即咨询</p>
+                    </div>
                 </div>
             </div>
         </section>
-
-        <section class="py-20 bg-[#FF7A00]/5">
-            <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
-                <h2 class="text-4xl font-bold text-center mb-16">学员好评与结业证书</h2>
-                <div class="bg-white p-8 rounded-xl-16 shadow-light flex items-center justify-center h-48 secondary-gray">
-                    学员好评/结业证书走马灯组件占位 (信任背书：好评星级 4.9/5)
-                </div>
-            </div>
-        </section>
-
-        <section class="py-20">
-            <div class="max-w-4xl mx-auto px-4 sm:px-6 lg:px-8">
-                <h2 class="text-4xl font-bold text-center mb-12">常见问题 (FAQ)</h2>
-                <div class="space-y-4" id="faq-container">
-                    <div class="accordion-item bg-white rounded-lg-12 shadow-light border border-gray-100">
-                        <button class="accordion-header w-full flex justify-between items-center p-5 font-semibold text-lg text-gray-800 focus:outline-none" aria-expanded="false">
-                            课程适合完全没有AI基础的人吗？
-                            <span class="accordion-icon transition-transform duration-300 transform">+</span>
-                        </button>
-                        <div class="accordion-content p-5 pt-0 secondary-gray hidden" aria-hidden="true">
-                            当然适合！我们的课程从0门槛开始，特别是AI漫剧体验课，旨在让您90分钟内跑通第一个作品。
-                        </div>
-                    </div>
-                    <div class="accordion-item bg-white rounded-lg-12 shadow-light border border-gray-100">
-                        <button class="accordion-header w-full flex justify-between items-center p-5 font-semibold text-lg text-gray-800 focus:outline-none" aria-expanded="false">
-                            系统班的“陪跑”具体包含哪些服务？
-                            <span class="accordion-icon transition-transform duration-300 transform">+</span>
-                        </button>
-                        <div class="accordion-content p-5 pt-0 secondary-gray hidden" aria-hidden="true">
-                            系统班包含6–8周的线上授课、1对1辅导、作业批改、定制SOP、私有风格包交付以及毕业路演，确保您能独立运营账号。
-                        </div>
-                    </div>
-                    <div class="accordion-item bg-white rounded-lg-12 shadow-light border border-gray-100">
-                        <button class="accordion-header w-full flex justify-between items-center p-5 font-semibold text-lg text-gray-800 focus:outline-none" aria-expanded="false">
-                            AI GEO实战课的独特性是什么？
-                            <span class="accordion-icon transition-transform duration-300 transform">+</span>
-                        </button>
-                        <div class="accordion-content p-5 pt-0 secondary-gray hidden" aria-hidden="true">
-                            GEO（Generative Engine Optimization）是面向AI搜索和生成式推荐的优化，不同于传统SEO，它关注的是内容如何被AI更准确地引用和生成，是未来的内容生产力。
-                        </div>
-                    </div>
-                </div>
-                <div class="mt-10 text-center">
-                    <a href="/faq" class="font-semibold py-3 px-6 rounded-lg-12 btn-secondary shadow-light">查看所有 FAQ</a>
-                </div>
-            </div>
-        </section>
-
     </main>
 
-    <footer class="bg-gray-50 border-t border-gray-200 py-12 mt-20">
-        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
-            <div class="grid grid-cols-2 md:grid-cols-5 gap-8">
-                <div>
-                    <h4 class="font-bold text-gray-900 mb-4">快速链接</h4>
-                    <ul class="space-y-3 text-sm secondary-gray">
-                        <li><a href="/courses" class="hover:text-[#FF7A00]">课程中心</a></li>
-                        <li><a href="/mentors" class="hover:text-[#FF7A00]">导师团队</a></li>
-                        <li><a href="/cases" class="hover:text-[#FF7A00]">学员案例</a></li>
-                        <li><a href="/knowledge" class="hover:text-[#FF7A00]">知识库</a></li>
-                    </ul>
-                </div>
-                <div>
-                    <h4 class="font-bold text-gray-900 mb-4">联系我们</h4>
-                    <ul class="space-y-3 text-sm secondary-gray">
-                        <li>微信：AILightHouse_Support</li>
-                        <li>邮箱：contact@ailighthouse.com</li>
-                        <li>电话：400-XXXX-XXX</li>
-                    </ul>
-                </div>
-                <div class="col-span-2 md:col-span-1">
-                    <h4 class="font-bold text-gray-900 mb-4">关注我们</h4>
-                    <div class="bg-white p-4 rounded-xl-16 shadow-light w-32 h-32 flex items-center justify-center text-center secondary-gray">
-                        公众号/社媒二维码占位
-                    </div>
-                </div>
-            </div>
-
-            <div class="mt-12 pt-8 border-t border-gray-200 text-center">
-                <p class="text-sm text-gray-500">
-                    &copy; <script>document.write(new Date().getFullYear())</script> AI灯塔. All rights reserved. 
-                    <span class="font-bold text-gray-700 ml-2">深圳共生智汇科技有限公司出品</span>
-                </p>
-            </div>
+    <footer>
+        <div class="container">
+            <p>&copy; 2024 AI 灯塔. 版权所有.</p>
         </div>
     </footer>
 
+    <div id="universalModal" class="modal">
+        <div id="modalContent" class="modal-content">
+            <span class="close-button">&times;</span>
+            <div id="modalBody" class="modal-body">
+                </div>
+        </div>
+    </div>
+
     <script>
-        document.addEventListener('DOMContentLoaded', () => {
-            // ------------------------------------------
-            // 1. FAQ 手风琴 (Accordion) 交互
-            // ------------------------------------------
-            const headers = document.querySelectorAll('.accordion-header');
-            headers.forEach(header => {
-                header.addEventListener('click', () => {
-                    const item = header.parentElement;
-                    const content = header.nextElementSibling;
-                    const icon = header.querySelector('.accordion-icon');
-                    const isExpanded = header.getAttribute('aria-expanded') === 'true';
+        // JS 数据和逻辑开始
 
-                    // 切换状态
-                    if (isExpanded) {
-                        content.classList.add('hidden');
-                        content.setAttribute('aria-hidden', 'true');
-                        header.setAttribute('aria-expanded', 'false');
-                        icon.textContent = '+';
-                    } else {
-                        // 关闭所有其他打开的
-                        document.querySelectorAll('.accordion-header[aria-expanded="true"]').forEach(openHeader => {
-                            if (openHeader !== header) {
-                                openHeader.nextElementSibling.classList.add('hidden');
-                                openHeader.nextElementSibling.setAttribute('aria-hidden', 'true');
-                                openHeader.setAttribute('aria-expanded', 'false');
-                                openHeader.querySelector('.accordion-icon').textContent = '+';
-                            }
-                        });
+        // 导师数据（占位图，待替换） - 暂时使用占位符，以便快速上线功能
+        const MENTOR_IMAGE_BASE_URL = 'https://placehold.co/120x120/FF7A00/white?text=';
+        const mentors = [
+            {
+                id: 'lucy',
+                name: 'Lucy',
+                title: 'AI商业化导师',
+                expertise: 'AI商业化、AIGC流程落地、增长策略',
+                bio: '毕业于华南理工大学 国际金融专业，阿里研究院人工智能高级训练师执证导师。她专注于将复杂的AI技术转化为可落地的商业模式和高效生产力流程。',
+                imgAlt: '30多岁女性，黑色职业西装，白衬衫，微笑正面，白色背景，写实摄影',
+                avatar: MENTOR_IMAGE_BASE_URL + 'Lucy' // 占位图
+            },
+            {
+                id: 'zhangli',
+                name: '张丽',
+                title: '数据科学专家',
+                expertise: '数据科学、知识库构建、可解释 AI',
+                bio: '毕业于中南工大（研究生）物理系，哥伦比亚大学人工智能专业研修。拥有十年数据科学和算法模型经验，擅长企业级知识库的搭建和优化。',
+                imgAlt: '30多岁女性，浅灰西装，短发，白色背景，写实商务证件照',
+                avatar: MENTOR_IMAGE_BASE_URL + '张丽' // 占位图
+            },
+            {
+                id: 'wangmu',
+                name: '王牧',
+                title: '生成式模型专家',
+                expertise: '生成式模型与多模态检索、内容算法评估',
+                bio: '清华大学自动化系硕士，前字节跳动算法工程师。在多模态生成和内容一致性领域有深入研究，是 AI 漫剧系统陪跑班的核心技术导师。',
+                imgAlt: '30岁左右男性，深蓝西装+白衬衫+深色领带，短发，白色背景，写实商务证件照',
+                avatar: MENTOR_IMAGE_BASE_URL + '王牧' // 占位图
+            },
+        ];
 
-                        // 打开当前项
-                        content.classList.remove('hidden');
-                        content.setAttribute('aria-hidden', 'false');
-                        header.setAttribute('aria-expanded', 'true');
-                        icon.textContent = '−'; // 使用减号表示展开
-                    }
-                });
-            });
-
-            // ------------------------------------------
-            // 2. 导师卡片内容注入
-            // ------------------------------------------
-            const container = document.getElementById('mentor-cards-container');
-            const template = document.getElementById('mentor-card-template');
-
-            if (container && template) {
-                // 清空占位内容，准备注入
-                container.innerHTML = '';
-                
-                mentors.forEach((mentor, index) => {
-                    const clone = template.content.cloneNode(true);
-                    const link = clone.querySelector('a');
-                    link.href = `/mentors/${index}`; // 动态链接
-
-                    clone.querySelectorAll('[data-content]').forEach(el => {
-                        const key = el.getAttribute('data-content');
-                        el.textContent = mentor[key];
-                    });
-
-                    clone.querySelectorAll('img[data-src]').forEach(img => {
-                        const srcKey = img.getAttribute('data-src');
-                        const altKey = img.getAttribute('data-alt');
-                        img.src = mentor[srcKey];
-                        img.alt = mentor[altKey]; // 设置无障碍 alt 文本
-                    });
-
-                    container.appendChild(clone);
-                });
-
-                // 由于导师卡片容器是 grid，我们需要将 template 从隐藏状态移除
-                container.style.display = 'grid'; 
-            }
-        });
-        
-        // ------------------------------------------
-        // 3. Modal / Drawer 交互占位（用于按钮点击）
-        // ------------------------------------------
-        document.querySelectorAll('a[href="/contact"], a[href^="/courses/"]').forEach(btn => {
-            btn.addEventListener('click', (e) => {
-                // 仅对特定的 CTA 按钮模拟弹窗，详情页链接不阻止默认行为
-                if (e.currentTarget.textContent.includes('立即报名') || e.currentTarget.textContent.includes('免费体验')) {
-                    e.preventDefault();
-                    alert("弹出 '报名表单 / 试看视频' Modal/Drawer 占位。\n\n功能：此位置应弹出包含联系表单或视频播放器的组件。\n\n请在实际部署时使用 React/Vue Modal 或第三方库实现此功能。");
+        // 课程数据
+        const courses = [
+            {
+                id: 'exp',
+                title: 'AI漫剧体验课',
+                description: '0门槛上手，从脚本到成片一次走通。',
+                price: '¥68.9',
+                tag: '新品',
+                details: {
+                    h2: 'AI漫剧体验课 - 课程大纲',
+                    sections: [
+                        { title: '第一部分：AI漫剧基础认知', content: '了解AI漫剧的商业价值与未来趋势；学习工具链概览。' },
+                        { title: '第二部分：从零到一实战', content: '使用AI工具快速生成高质量脚本；人物设定与场景构建；AI绘画出图技巧；配音与后期合成。' },
+                        { title: '第三部分：变现与发布', content: '平台规则详解；如何快速实现第一笔收益。' }
+                    ]
                 }
-            });
+            },
+            {
+                id: 'geo',
+                title: 'AI GEO 三天实战课',
+                description: '让内容在 AI 搜索/推荐中“被更好地生成、被更频繁地引用”。',
+                price: '¥199',
+                tag: '热销',
+                details: {
+                    h2: 'AI GEO 三天实战课 - 课程大纲',
+                    sections: [
+                        { title: '第一天：GEO原理与应用', content: '深度解析AI内容生态中的GEO（Generation, Embedding, Optimization）原理；如何让你的内容被AI优先识别。' },
+                        { title: '第二天：内容生成与嵌入', content: '掌握高阶AIGC工具的应用技巧；学习高效嵌入特定关键词和知识点的方法。' },
+                        { title: '第三天：实战优化与评估', content: '通过数据分析对生成内容进行迭代优化；建立可评估的AI内容质量标准。' }
+                    ]
+                }
+            },
+            {
+                id: 'system',
+                title: 'AI漫剧“陪跑”从入门到精通',
+                description: '从 0 到 1 打造可持续产账号与矩阵，含一对一辅导。',
+                price: '¥6980',
+                tag: '系统班',
+                details: {
+                    h2: 'AI漫剧系统班 - 课程大纲',
+                    sections: [
+                        { title: '阶段一：底层逻辑与账号定位', content: '独家 AI 算法推流机制解析；高利润赛道选择与差异化定位；账号矩阵搭建策略。' },
+                        { title: '阶段二：高效工业化流程', content: 'AI 脚本创作高级技巧（长篇故事一致性）；人物/场景/画风的精细化控制；一键批量生成工作流搭建。' },
+                        { title: '阶段三：商业变现与持续增长', content: '广告植入、知识付费等多种变现模式；流量复用与二次转化策略；一对一导师辅导与陪跑服务。' }
+                    ]
+                }
+            },
+        ];
+
+        // 联系信息 (已更新)
+        const CONTACT_INFO = {
+            name: 'Lucy',
+            phone: '19868272319',
+            // 占位符，如果用户提供二维码图片，需要替换这里的 URL
+            wechatQR: 'https://placehold.co/200x200/FF7A00/white?text=微信二维码' 
+        };
+
+        // 获取 DOM 元素
+        const courseCardsContainer = document.getElementById('course-cards');
+        const mentorCardsContainer = document.getElementById('mentor-cards');
+        const modal = document.getElementById('universalModal');
+        const modalBody = document.getElementById('modalBody');
+        const closeButton = document.querySelector('.close-button');
+
+        // 渲染课程卡片
+        function renderCourseCards() {
+            courseCardsContainer.innerHTML = courses.map(course => `
+                <div class="card course-card" onclick="openCourseModal('${course.id}')">
+                    <span class="tag ${course.tag === '新品' ? 'new' : course.tag === '系统班' ? 'system' : ''}">${course.tag}</span>
+                    <h3>${course.title}</h3>
+                    <p>${course.description}</p>
+                    <div class="price">${course.price} <small>起</small></div>
+                    <a class="cta-button" style="text-align: center; padding: 8px 15px; width: fit-content; margin-top: 10px;">了解详情并报名</a>
+                </div>
+            `).join('');
+        }
+
+        // 渲染导师卡片
+        function renderMentorCards() {
+            mentorCardsContainer.innerHTML = mentors.map(mentor => `
+                <div class="card mentor-card" onclick="openMentorModal('${mentor.id}')">
+                    <img src="${mentor.avatar}" alt="${mentor.imgAlt}">
+                    <h3>${mentor.name}</h3>
+                    <div class="title">${mentor.title}</div>
+                    <div class="expertise">${mentor.expertise.split('、').join(' | ')}</div>
+                </div>
+            `).join('');
+        }
+
+        // 渲染模态框内容：课程
+        function openCourseModal(courseId) {
+            const course = courses.find(c => c.id === courseId);
+            if (!course) return;
+
+            let detailsHTML = course.details.sections.map(section => `
+                <h3>${section.title}</h3>
+                <p>${section.content}</p>
+            `).join('');
+
+            modalBody.innerHTML = `
+                <h2>${course.details.h2}</h2>
+                ${detailsHTML}
+                <div style="text-align: center; margin-top: 30px;">
+                    <a href="#" class="cta-button" onclick="openContactModal(event)" style="padding: 12px 30px; font-size: 18px;">立即咨询课程详情</a>
+                </div>
+            `;
+            modal.style.display = 'block';
+        }
+
+        // 渲染模态框内容：导师
+        function openMentorModal(mentorId) {
+            const mentor = mentors.find(m => m.id === mentorId);
+            if (!mentor) return;
+
+            modalBody.innerHTML = `
+                <div class="mentor-modal-content">
+                    <img src="${mentor.avatar}" alt="${mentor.imgAlt}">
+                    <div class="mentor-details">
+                        <h2>${mentor.name} 导师</h2>
+                        <div class="mentor-title">${mentor.title}</div>
+                        <div class="mentor-expertise">专长：${mentor.expertise}</div>
+                        <h3>导师简介</h3>
+                        <p class="mentor-bio">${mentor.bio}</p>
+                        <div style="margin-top: 20px;">
+                            <a href="#" class="cta-button" onclick="openContactModal(event)" style="padding: 10px 20px;">预约导师咨询</a>
+                        </div>
+                    </div>
+                </div>
+            `;
+            modal.style.display = 'block';
+        }
+
+        // 渲染模态框内容：联系我们 (已更新)
+        function openContactModal(event) {
+            if (event) event.preventDefault(); // 阻止导航跳转
+
+            modalBody.innerHTML = `
+                <div class="contact-modal-body">
+                    <h2>联系我们 - 立即咨询</h2>
+                    <p style="font-size: 18px; color: #666;">请通过以下方式联系我们，我们将为您提供专属的学习顾问服务。</p>
+                    
+                    <div class="contact-info-block">
+                        <p>联系人：<span>${CONTACT_INFO.name}</span></p>
+                        <p>手机/微信：<span>${CONTACT_INFO.phone}</span></p>
+                    </div>
+
+                    <h3>添加微信快速咨询</h3>
+                    <img src="${CONTACT_INFO.wechatQR}" alt="微信二维码" class="qr-code">
+                    <p class="note">（请截图保存，打开微信扫码添加好友）</p>
+
+                    <p style="margin-top: 30px; font-weight: bold; color: #FF7A00;">期待与你一起点亮 AI 学习之路！</p>
+                </div>
+            `;
+            modal.style.display = 'block';
+        }
+
+        // 渲染模态框内容：FAQ
+        function openFAQModal() {
+            modalBody.innerHTML = `
+                <h2>常见问题解答 (FAQ)</h2>
+                <h3>Q: 课程适合零基础学员吗？</h3>
+                <p>A: 我们所有的课程，包括系统班，都为零基础学员设计了完整的入门模块。我们会从最基础的工具使用、AI 概念讲起，确保每个学员都能跟上进度。</p>
+                
+                <h3>Q: 课程是如何授课的？</h3>
+                <p>A: 课程以录播课为主，方便您随时学习；系统班则提供在线直播答疑和一对一导师陪跑辅导，确保实战项目的落地效果。</p>
+
+                <h3>Q: 学习后可以达到什么效果？</h3>
+                <p>A: 我们的目标是让学员构建“可复制的 AI 生产力”。无论你是想通过 AI 提高工作效率，还是希望掌握 AI 漫剧/内容制作技能，都能实现从 0 到 1 的能力提升和商业变现。</p>
+                <div style="text-align: center; margin-top: 30px;">
+                    <a href="#" class="action-button secondary" onclick="openContactModal(event)" style="padding: 12px 30px; font-size: 18px;">还有疑问？联系我们</a>
+                </div>
+            `;
+            modal.style.display = 'block';
+        }
+
+
+        // 模态框事件监听
+        closeButton.onclick = function() {
+            modal.style.display = 'none';
+        }
+
+        window.onclick = function(event) {
+            if (event.target == modal) {
+                modal.style.display = 'none';
+            }
+        }
+
+        // 初始化渲染
+        document.addEventListener('DOMContentLoaded', () => {
+            renderCourseCards();
+            renderMentorCards();
         });
 
-         // ------------------------------------------
-        // 4. Schema.org (JSON-LD) for SEO
-        // ------------------------------------------
-        const schema = {
-            "@context": "https://schema.org",
-            "@type": "Organization",
-            "name": "AI灯塔",
-            "url": "https://www.ailighthouse.com/",
-            "logo": "https://placehold.co/120x120/FF7A00/white?text=AI%E7%81%AF%E5%A1%94",
-            "description": "用实战课程与可复制方法论，7–45 天构建 AI 生产力。",
-            "contactPoint": {
-                "@type": "ContactPoint",
-                "telephone": "400-XXXX-XXX",
-                "contactType": "Customer Service"
-            }
-        };
-        const script = document.createElement('script');
-        script.type = 'application/ld+json';
-        script.textContent = JSON.stringify(schema);
-        document.head.appendChild(script);
+        // JS 数据和逻辑结束
     </script>
 </body>
 </html>
