@@ -1,0 +1,117 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>问候页面</title>
+    <style>
+        body {
+            font-family: "Segoe UI", "PingFang SC", sans-serif;
+            display: flex;
+            justify-content: center;
+            align-items: center;
+            min-height: 100vh;
+            margin: 0;
+            background: linear-gradient(135deg, #fdfbfb 0%, #ebedee 100%);
+        }
+
+        .card {
+            background-color: #ffffff;
+            padding: 40px;
+            border-radius: 16px;
+            box-shadow: 0 10px 30px rgba(0, 0, 0, 0.1);
+            text-align: center;
+            max-width: 360px;
+            width: 100%;
+        }
+
+        h1 {
+            margin-bottom: 24px;
+            font-size: 24px;
+            color: #333333;
+        }
+
+        label {
+            display: block;
+            margin-bottom: 12px;
+            font-weight: 600;
+            color: #555555;
+        }
+
+        input[type="text"] {
+            width: 100%;
+            padding: 12px 14px;
+            font-size: 16px;
+            border: 1px solid #d0d0d0;
+            border-radius: 8px;
+            transition: border-color 0.2s ease, box-shadow 0.2s ease;
+        }
+
+        input[type="text"]:focus {
+            outline: none;
+            border-color: #5a8dee;
+            box-shadow: 0 0 0 3px rgba(90, 141, 238, 0.2);
+        }
+
+        button {
+            margin-top: 20px;
+            width: 100%;
+            padding: 12px 18px;
+            font-size: 16px;
+            color: #ffffff;
+            background-color: #5a8dee;
+            border: none;
+            border-radius: 8px;
+            cursor: pointer;
+            transition: background-color 0.2s ease, transform 0.1s ease;
+        }
+
+        button:hover {
+            background-color: #4c7bd8;
+        }
+
+        button:active {
+            transform: translateY(1px);
+        }
+
+        #greeting {
+            margin-top: 24px;
+            min-height: 1.5em;
+            font-size: 18px;
+            color: #2a2a2a;
+            font-weight: 600;
+        }
+    </style>
+</head>
+<body>
+    <div class="card">
+        <h1>请输入你的名字</h1>
+        <label for="name-input">名字</label>
+        <input id="name-input" type="text" placeholder="例如：小明">
+        <button type="button" id="greet-button">打招呼</button>
+        <div id="greeting" aria-live="polite"></div>
+    </div>
+
+    <script>
+        const nameInput = document.getElementById('name-input');
+        const greetingOutput = document.getElementById('greeting');
+        const greetButton = document.getElementById('greet-button');
+
+        function greet() {
+            const name = nameInput.value.trim();
+            if (name) {
+                greetingOutput.textContent = `你好，${name}！很高兴见到你！`;
+            } else {
+                greetingOutput.textContent = '你好！请先输入你的名字。';
+            }
+        }
+
+        greetButton.addEventListener('click', greet);
+        nameInput.addEventListener('keydown', (event) => {
+            if (event.key === 'Enter') {
+                greet();
+            }
+        });
+    </script>
+</body>
+</html>
